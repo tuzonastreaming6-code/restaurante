@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel de Mozos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="page-admin">
+
+  <div class="topbar">
+    <div class="topbar-brand">
+      <div class="topbar-logo">M</div>
+      <div>
+        <h1>Panel de Mozos</h1>
+        <p class="subtitulo" id="infoRestaurante">Restaurante: —</p>
+      </div>
+    </div>
+
+    <div class="acciones">
+      <button class="boton-secundario" id="btnActivarAudio">🔔 Activar sonido</button>
+      <button class="boton-salir" id="btnSalir">Cerrar sesión</button>
+    </div>
+  </div>
+
+  <div class="contenedor">
+    <div class="resumen">
+      <div class="caja">
+        <strong>Pendientes</strong>
+        <div id="cantidadPendientes">0</div>
+      </div>
+      <div class="caja">
+        <strong>Atendidas</strong>
+        <div id="cantidadAtendidas">0</div>
+      </div>
+    </div>
+
+    <div id="listaSolicitudes" class="grid"></div>
+  </div>
+
+  <script type="module" src="admin.js"></script>
+  <script type="module" src="firebase.js"></script>
+</body>
+</html>
